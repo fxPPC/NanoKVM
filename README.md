@@ -1,5 +1,7 @@
 # NanoKVM
 
+This fork adds only [remote syslog support](server/README.md#remote-syslog) as an optional Go module. It is disabled by default.
+
 <div align="center">
   <br>
   <img src="https://wiki.sipeed.com/hardware/assets/NanoKVM/introduce/NanoKVM_3.png" alt="NanoKVM" style="margin: 20px 0;">
